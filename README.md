@@ -1,14 +1,14 @@
-# 🌍 Global Undernutrition: a FAO Data Study (2013 to 2017)
+# Global Undernutrition: a FAO Data Study (2013 to 2017)
 
 **Does the world produce enough food to feed everyone, and if so, why are 535 million people still undernourished?** A public health study in Python on four FAOSTAT extracts, extended after delivery with a typology of countries by food profile.
 
 [![Presentation preview](images/presentation_preview.png)](https://bader28-lab.github.io/global-undernutrition-fao-analysis/)
 
-👉 **[View the presentation](https://bader28-lab.github.io/global-undernutrition-fao-analysis/)** · **[Read the notebook on nbviewer](https://nbviewer.org/github/bader28-lab/global-undernutrition-fao-analysis/blob/main/notebooks/fao_undernutrition_analysis.ipynb)**
+**[View the presentation](https://bader28-lab.github.io/global-undernutrition-fao-analysis/)** · **[Read the notebook on nbviewer](https://nbviewer.org/github/bader28-lab/global-undernutrition-fao-analysis/blob/main/notebooks/fao_undernutrition_analysis.ipynb)**
 
 Project 4 of the OpenClassrooms Data Analyst program · Deliverables (notebook, presentation) are in French.
 
-## 📋 Business context
+## Business context
 
 A researcher at a food security agency (case study) is preparing a study on undernutrition and asks for figures to support it:
 
@@ -17,7 +17,7 @@ A researcher at a food security agency (case study) is preparing a study on unde
 3. How food supply is used: human food, animal feed, losses, processing.
 4. The countries most affected, the largest recipients of food aid, and the countries with the lowest and highest calorie supply.
 
-## 🎯 Key results
+## Key results
 
 - **535.7 million people undernourished in 2017**, 7.1% of the world population.
 - **Food supply could feed 110.9% of the world population** (8.37 billion people at 2,500 kcal a day), and 91.5% with plant products alone. Undernutrition is a problem of distribution and access, not of production.
@@ -28,7 +28,7 @@ A researcher at a food security agency (case study) is preparing a study on unde
 
 ![Typology of countries by food profile](images/09_typologie_pays.png)
 
-## 📁 Data
+## Data
 
 Four FAOSTAT extracts, aggregated by country:
 
@@ -41,7 +41,7 @@ Four FAOSTAT extracts, aggregated by country:
 
 These files were prepared for the course and are not redistributed here. The same indicators are available on [FAOSTAT](https://www.fao.org/faostat/) (Food Balances, Suite of Food Security Indicators, Food Aid Shipments). `data/zone_iso3.csv` is my own table linking FAO country names to ISO codes.
 
-## 🔬 Approach
+## Approach
 
 | Decision | Why |
 |---|---|
@@ -63,7 +63,7 @@ I reviewed my own notebook after the defense. The commit history shows each step
 
 ![Undernutrition map, 2017](images/08_carte_sous_nutrition.png)
 
-## 🎓 Skills
+## Skills
 
 - Clean and harmonize several datasets with different units and granularities
 - Join datasets on country and year, and check what each join keeps or drops
@@ -72,7 +72,7 @@ I reviewed my own notebook after the defense. The commit history shows each step
 - Spot and fix a silent data quality bug in a published visual
 - Present findings to a non technical audience
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Tool | Use |
 |---|---|
@@ -83,7 +83,7 @@ I reviewed my own notebook after the defense. The commit history shows each step
 | Jupyter | Analysis notebook |
 | HTML, CSS, JavaScript | Presentation website (GitHub Pages) |
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── notebooks/
@@ -97,7 +97,7 @@ I reviewed my own notebook after the defense. The commit history shows each step
 
 The notebook is large because of its charts: [open it on nbviewer](https://nbviewer.org/github/bader28-lab/global-undernutrition-fao-analysis/blob/main/notebooks/fao_undernutrition_analysis.ipynb) if GitHub does not display it.
 
-## ▶️ How to reproduce
+## How to reproduce
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -106,7 +106,7 @@ pip install -r requirements.txt
 cd notebooks && jupyter notebook fao_undernutrition_analysis.ipynb
 ```
 
-## ⚠️ Limitations
+## Limitations
 
 - **Supply, not consumption**: food balance sheets measure what is available in a country, not what households actually eat or waste.
 - **2,500 kcal is a simplification**: real needs vary with age, sex and activity, so the "people fed" figures are orders of magnitude.
@@ -114,10 +114,10 @@ cd notebooks && jupyter notebook fao_undernutrition_analysis.ipynb
 - **Typology scope**: 89 countries with a published undernutrition estimate and at least one million inhabitants. Most high income countries have no estimate and are not covered. Silhouette scores are modest: countries form a continuum, and the groups are a help for prioritizing, not hard boundaries.
 - **The presentation predates the review**: it calls 2,500 kcal a minimum survival threshold, which overstates it, and does not include the typology.
 
-## 🔒 Privacy
+## Privacy
 
 Country level public statistics only: no personal data at any step.
 
-## 👤 Author
+## Author
 
 **Bader B.**, Data Analyst in training at OpenClassrooms
