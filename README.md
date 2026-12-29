@@ -2,9 +2,9 @@
 
 **Does the world produce enough food to feed everyone, and if so, why are 535 million people still undernourished?** A public health study in Python on four FAOSTAT extracts, extended after delivery with a typology of countries by food profile.
 
-[![Presentation preview](images/presentation_preview.png)](https://bader.page/global-undernutrition-fao-analysis/)
+### Open online: [Presentation](https://bader.page/global-undernutrition-fao-analysis/) &nbsp;·&nbsp; [Interactive notebook](https://bader.page/global-undernutrition-fao-analysis/notebook.html)
 
-**[View the presentation](https://bader.page/global-undernutrition-fao-analysis/)** · **[Read the notebook online](https://bader.page/global-undernutrition-fao-analysis/notebook.html)**
+[![Presentation preview](images/presentation_preview.png)](https://bader.page/global-undernutrition-fao-analysis/)
 
 Project 4 of the OpenClassrooms Data Analyst program · Deliverables (notebook, presentation) are in French.
 
