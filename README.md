@@ -2,9 +2,9 @@
 
 **Does the world produce enough food to feed everyone, and if so, why are 535 million people still undernourished?** A public health study in Python on four FAOSTAT extracts, extended after delivery with a typology of countries by food profile.
 
-[![Presentation preview](images/presentation_preview.png)](https://bader28-lab.github.io/global-undernutrition-fao-analysis/)
+[![Presentation preview](images/presentation_preview.png)](https://bader.page/global-undernutrition-fao-analysis/)
 
-**[View the presentation](https://bader28-lab.github.io/global-undernutrition-fao-analysis/)** · **[Read the notebook on nbviewer](https://nbviewer.org/github/bader28-lab/global-undernutrition-fao-analysis/blob/main/notebooks/fao_undernutrition_analysis.ipynb)**
+**[View the presentation](https://bader.page/global-undernutrition-fao-analysis/)** · **[Read the notebook online](https://bader.page/global-undernutrition-fao-analysis/notebook.html)**
 
 Project 4 of the OpenClassrooms Data Analyst program · Deliverables (notebook, presentation) are in French.
 
@@ -91,11 +91,13 @@ I reviewed my own notebook after the defense. The commit history shows each step
 ├── data/
 │   └── zone_iso3.csv        FAO country names to ISO codes (FAOSTAT files not included)
 ├── images/                  Charts and maps exported by the notebook
-├── docs/                    Presentation website, served by GitHub Pages
+├── docs/                    Presentation and web version of the notebook, served by GitHub Pages
+├── scripts/
+│   └── build_html.py        Builds the web version of the notebook
 └── requirements.txt
 ```
 
-The notebook is large because of its charts: [open it on nbviewer](https://nbviewer.org/github/bader28-lab/global-undernutrition-fao-analysis/blob/main/notebooks/fao_undernutrition_analysis.ipynb) if GitHub does not display it.
+If GitHub does not display the notebook, read its [web version](https://bader.page/global-undernutrition-fao-analysis/notebook.html), built with `scripts/build_html.py`.
 
 ## How to reproduce
 
@@ -120,4 +122,4 @@ Country level public statistics only: no personal data at any step.
 
 ## Author
 
-**Bader B.**, Data Analyst in training at OpenClassrooms
+**Bader B.**, Data Analyst in training at OpenClassrooms · [bader.page](https://bader.page) · [LinkedIn](https://www.linkedin.com/in/bader-b-2340a13b6/)
